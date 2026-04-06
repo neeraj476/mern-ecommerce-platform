@@ -117,7 +117,7 @@ Make sure to add:
 
 ## 📸 Screenshots
 
-> Add screenshots of your UI here (Dashboard, Products, Orders)
+
 
 ---
 
